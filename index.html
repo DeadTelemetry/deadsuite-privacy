@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dead Suite Privacy Policy — Dead Telemetry Technologies</title>
+  <meta name="description" content="Privacy Policy for all nine Dead Suite (Dead Tech) Android applications by Dead Telemetry Technologies.">
+  <style>
+    :root {
+      --bg: #07090C;
+      --card: #10151B;
+      --border: #1F2A36;
+      --text: #EAF2F6;
+      --sub: #9AAABB;
+      --red: #EF4444;
+      --green: #2EE59D;
+      --cyan: #38BDF8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+    .brand .dead { color: var(--red); }
+    .meta {
+      color: var(--sub);
+      font-size: 14px;
+      margin: 0 0 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(46, 229, 157, 0.12);
+      color: var(--green);
+      border: 1px solid rgba(46, 229, 157, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 28px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 0 0 12px;
+      color: var(--green);
+    }
+    h3 {
+      font-size: 15px;
+      margin: 18px 0 6px;
+      color: var(--cyan);
+    }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    li { margin: 4px 0; color: var(--text); }
+    p { margin: 8px 0; }
+    code {
+      background: #0A0E13;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.9em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: #D8E6F3;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .app-pill {
+      background: #0A0E13;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+    .app-pill strong { display: block; color: var(--text); }
+    .app-pill span { color: var(--sub); font-size: 12px; font-family: ui-monospace, monospace; }
+    footer {
+      text-align: center;
+      color: #64748B;
+      font-size: 13px;
+      margin-top: 24px;
+    }
+    footer .dead { color: var(--red); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand"><span class="dead">Dead</span> Suite Privacy Policy</p>
+      <p class="meta">Dead Telemetry Technologies &bull; Last updated: December 29, 2026</p>
+      <span class="badge">ZERO ANALYTICS &bull; ZERO ADS &bull; ZERO TRACKING</span>
+      <div class="apps-grid">
+        <div class="app-pill"><strong>Dead Suite Hub</strong><span>com.deadsuite.hub</span></div>
+        <div class="app-pill"><strong>Dead Vault</strong><span>com.deadsuite.vault</span></div>
+        <div class="app-pill"><strong>Dead DNS &amp; Firewall</strong><span>com.deadsuite.dns</span></div>
+        <div class="app-pill"><strong>Dead Sync</strong><span>com.deadsuite.sync</span></div>
+        <div class="app-pill"><strong>Dead Notes</strong><span>com.deadsuite.notes</span></div>
+        <div class="app-pill"><strong>Dead Auth</strong><span>com.deadsuite.auth</span></div>
+        <div class="app-pill"><strong>Dead Link</strong><span>com.deadsuite.link</span></div>
+        <div class="app-pill"><strong>Dead Shred</strong><span>com.deadsuite.shred</span></div>
+        <div class="app-pill"><strong>Dead Pass</strong><span>com.deadsuite.pass</span></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Summary</h2>
+      <p>All nine Dead Suite applications are <strong>local-first privacy tools</strong>. We do <strong>not</strong> run servers, analytics, crash-reporting SDKs, advertising SDKs, tracking pixels, or user accounts. We do <strong>not</strong> collect, store, sell, or share any personal data.</p>
+      <p>Seven of the nine apps request zero <code>INTERNET</code> permission at all.</p>
+    </section>
+
+    <section>
+      <h2>2. Per-App Network &amp; Data Behavior</h2>
+
+      <h3>Dead Suite Hub (<code>com.deadsuite.hub</code>)</h3>
+      <ul>
+        <li><strong>Network access:</strong> None (<code>INTERNET</code> permission is not requested).</li>
+        <li><strong>Data stored:</strong> Local app lock preferences only.</li>
+        <li><strong>Cross-app communication:</strong> Uses Android signature-level permissions (<code>com.deadsuite.permission.LOCK_ALL</code> and <code>com.deadsuite.permission.PANIC_WIPE</code>) so only Dead Suite apps signed with the same developer key can send or receive Lock All and Panic Wipe signals.</li>
+      </ul>
+
+      <h3>Dead Vault (<code>com.deadsuite.vault</code>)</h3>
+      <ul>
+        <li><strong>Network access:</strong> None (<code>INTERNET</code> permission is not requested).</li>
+        <li><strong>Data stored:</strong> Files you explicitly import are encrypted on-device with AES-256-GCM using keys managed via the Android Keystore and stored only in app-private storage.</li>
+        <li><strong>Exports &amp; deletion:</strong> Portable <code>.dvlt</code> backups are created only when you explicitly export them. Deleting an item or running Panic Wipe performs cryptographic shredding (destroying the per-item key) with zero log retention.</li>
+      </ul>
+
+      <h3>Dead Notes (<code>com.deadsuite.notes</code>)</h3>
+      <ul>
+        <li><strong>Network access:</strong> None (<code>INTERNET</code> permission is not requested).</li>
+        <li><strong>Data stored:</strong> Notes you create are encrypted on-device with AES-256-GCM.</li>
+        <li><strong>Exports &amp; deletion:</strong> <code>.dnotes</code> backups and <code>.md</code> exports are created only when you explicitly trigger them. Burn-After-Read notes and deleted notes are removed locally with zero log retention.</li>
+      </ul>
+
+      <h3>Dead DNS &amp; Firewall (<code>com.deadsuite.dns</code>)</h3>
+      <ul>
+        <li><strong>Installed app list (<code>QUERY_ALL_PACKAGES</code>):</strong> Used strictly on-device to display installed user and system apps so you can select which apps to block or allow in the Split Tunneling firewall. Your installed app list is never transmitted off your device.</li>
+        <li><strong>Local VPN (<code>VpnService</code>):</strong> Used to run an on-device loopback firewall that blocks network traffic for apps you choose. Traffic is <strong>not</strong> routed through developer servers, inspected for advertising, monetized, or logged remotely.</li>
+        <li><strong>Custom DNS (<code>INTERNET</code>):</strong> If you configure a custom DNS resolver (such as Quad9, Mullvad, Cloudflare <code>1.1.1.1</code>, AdGuard, or your own IP), DNS queries are sent directly from your device to the DNS server you chose. The developer does not receive these queries.</li>
+        <li><strong>Foreground service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Keeps the user-enabled local loopback firewall active while running. Optional boot auto-start (<code>RECEIVE_BOOT_COMPLETED</code>) only restarts the firewall if you enable it in Settings.</li>
+        <li><strong>Local logs:</strong> Connection/firewall logs remain strictly on-device and can be restricted to RAM-only ephemeral mode.</li>
+      </ul>
+
+      <h3>Dead Sync (<code>com.deadsuite.sync</code>)</h3>
+      <ul>
+        <li><strong>Network access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>):</strong> Used strictly for direct peer-to-peer transfers over your local Wi-Fi / LAN using mDNS discovery (<code>_deadsync._tcp.</code>) and TCP sockets encrypted with <code>PBKDF2-HMAC-SHA256</code> (100,000 rounds) and <code>AES-256-GCM</code>.</li>
+        <li><strong>Cloud relay:</strong> None. Transfers never leave your local network unless you explicitly connect to a peer outside it.</li>
+        <li><strong>Inbox storage:</strong> Received files remain in app-private storage until you export or shred them (manually or via the configurable Auto-Shred timer).</li>
+      </ul>
+
+      <h3>Dead Auth (<code>com.deadsuite.auth</code>)</h3>
+      <ul>
+        <li><strong>Network access:</strong> None (<code>INTERNET</code> permission is not requested).</li>
+        <li><strong>Data stored:</strong> TOTP 2FA secrets you add are encrypted on-device with AES-256-GCM backed by the Android Keystore and stored only in app-private storage.</li>
+        <li><strong>Exports &amp; deletion:</strong> Portable <code>.dauth</code> backups are created only when you explicitly export them. Deleting an entry or running Panic Wipe destroys local keys and secrets.</li>
+      </ul>
+
+      <h3>Dead Link (<code>com.deadsuite.link</code>)</h3>
+      <ul>
+        <li><strong>Network access:</strong> None (<code>INTERNET</code> permission is not requested).</li>
+        <li><strong>How it works:</strong> Receives links via Android's share sheet (<code>ACTION_SEND</code>) or browser link handler (<code>ACTION_VIEW</code>), strips known tracking query parameters locally on-device, and optionally hands the cleaned URL back to another browser when you tap <strong>Open</strong>.</li>
+        <li><strong>History:</strong> Session cleaning history and counts remain in RAM only and are never written to disk or transmitted.</li>
+      </ul>
+
+      <h3>Dead Shred (<code>com.deadsuite.shred</code>)</h3>
+      <ul>
+        <li><strong>Network access:</strong> None (<code>INTERNET</code> permission is not requested).</li>
+        <li><strong>How it works:</strong> Overwrites user-selected files locally (1-Pass Zeros, 1-Pass Random, or 3-Pass DoD + <code>fsync</code> + truncate + unlink). Pre-wipe SHA-256 receipts remain in RAM only.</li>
+      </ul>
+
+      <h3>Dead Pass (<code>com.deadsuite.pass</code>)</h3>
+      <ul>
+        <li><strong>Network access:</strong> None (<code>INTERNET</code> permission is not requested).</li>
+        <li><strong>Data stored:</strong> Logins, notes, and recovery codes you save are encrypted on-device with AES-256-GCM backed by the Android Keystore and stored only in app-private storage.</li>
+        <li><strong>Exports &amp; deletion:</strong> Portable <code>.dpass</code> backups are created only when you explicitly export them. Deleting an entry or running Panic Wipe destroys local keys and saved credentials.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Backups &amp; Device Transfers</h2>
+      <p>All nine apps set <code>android:allowBackup="false"</code> and declare Android 12+ <code>dataExtractionRules</code> that exclude app-private files, databases, preferences, and external app data from cloud backups and automated device-to-device transfers.</p>
+    </section>
+
+    <section>
+      <h2>4. Biometrics</h2>
+      <p>Biometric authentication (<code>USE_BIOMETRIC</code>) is handled entirely by Android's system <code>BiometricPrompt</code>. Dead Suite apps never receive, store, or transmit raw biometric data.</p>
+    </section>
+
+    <section>
+      <h2>5. Third-Party Sharing</h2>
+      <p>None. Because we do not collect data, there is no data to share with third parties.</p>
+    </section>
+
+    <section>
+      <h2>6. Children's Privacy</h2>
+      <p>Dead Suite apps do not knowingly collect personal information from anyone, including children under 13.</p>
+    </section>
+
+    <section>
+      <h2>7. Changes to This Policy</h2>
+      <p>If app behavior changes in a future release, this policy will be updated with a new effective date prior to publishing the update.</p>
+    </section>
+
+    <section>
+      <h2>8. Bug Reports &amp; Contact</h2>
+      <p>All Dead Suite apps include an <strong>optional, user-initiated "Report Bugs" feature</strong> that prepares an email draft to <a href="mailto:deadtelemetry@gmail.com">deadtelemetry@gmail.com</a> via your device's email app (keeping 7 of the 9 apps at zero <code>INTERNET</code> permission).</p>
+      <ul>
+        <li>Crash logs are stored locally only on your device and contain <strong>only</strong> app version, Android version, device model, timestamp, and stack trace — never file names, note text, PINs, keys, or browsing history.</li>
+        <li><strong>Deletion pledge:</strong> All submitted bug report information and crash logs are <strong>securely destroyed once the bug fix is applied</strong>.</li>
+      </ul>
+      <p><strong>Developer / Contact:</strong> Dead Telemetry Technologies — <a href="mailto:deadtelemetry@gmail.com">deadtelemetry@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <span class="dead">Dead</span> Telemetry Technologies &bull; This page uses zero cookies, zero JavaScript, and zero analytics.
+    </footer>
+  </div>
+</body>
+</html>
